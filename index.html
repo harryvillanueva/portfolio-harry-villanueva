@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/606/606397.png">
     <title>Mi Portfolio | Harry Villanueva</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -33,8 +34,10 @@
         <a href="#contacto" onclick="toggleMenu()">Contacto</a>
         <button onclick="toggleMenu()" class="absolute top-8 right-8"><i data-lucide="x"></i></button>
     </div>
+    
 
     <main class="max-w-6xl mx-auto px-6 pt-32">
+        
         <section id="inicio" class="min-h-[80vh] flex flex-col justify-center items-center text-center">
             <div class="inline-block px-4 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-400 text-sm mb-6 animate-pulse">Disponible para nuevos proyectos</div>
             <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Diseñando el futuro de la <br><span class="gradient-text">Web Moderna</span></h1>
@@ -44,6 +47,44 @@
                 <a href="#contacto" class="px-8 py-3 border border-slate-700 text-white hover:bg-slate-800 rounded-xl font-semibold transition">Contactar</a>
             </div>
         </section>
+        <section id="sobre-mi" class="py-24">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="text-white">
+            <h2 class="text-3xl font-bold mb-6">Sobre mí</h2>
+            <p class="text-slate-400 mb-6 leading-relaxed">
+                Como estudiante apasionado por el desarrollo, me enfoco en el "clean code" y la eficiencia. Mi objetivo es transformar ideas complejas en interfaces intuitivas y potentes backends.
+            </p>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="flex items-center gap-2 text-slate-300">
+                    <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> Java & Spring Boot
+                </div>
+                <div class="flex items-center gap-2 text-slate-300">
+                    <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> JavaScript (ES6+)
+                </div>
+                <div class="flex items-center gap-2 text-slate-300">
+                    <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> PHP & MySQL
+                </div>
+                <div class="flex items-center gap-2 text-slate-300">
+                    <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> HTML5 & CSS3
+                </div>
+            </div>
+        </div>
+        
+        <div class="glass-card p-8 rounded-3xl relative overflow-hidden text-white">
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyan-500/20 blur-3xl rounded-full"></div>
+            <div class="flex justify-between items-center mb-8">
+                <span class="text-sm text-slate-400">Status del servidor</span>
+                <span class="w-2 h-2 rounded-full bg-green-500 shadow-[0_0_10px_#22c55e]"></span>
+            </div>
+            <code class="text-indigo-400 block mb-2 font-mono text-sm">class Developer {</code>
+            <code class="text-slate-300 block ml-4 mb-2 font-mono text-sm">constructor() {</code>
+            <code class="text-slate-300 block ml-8 mb-2 font-mono text-sm">this.name = "Harry Villanueva";</code>
+            <code class="text-slate-300 block ml-8 mb-2 font-mono text-sm">this.passion = "Building Web Apps";</code>
+            <code class="text-slate-300 block ml-4 mb-2 font-mono text-sm">}</code>
+            <code class="text-indigo-400 block font-mono text-sm">}</code>
+        </div>
+    </div>
+</section>
 
         <section id="proyectos" class="py-24">
             <div class="mb-12">
