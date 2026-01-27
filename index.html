@@ -3,85 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
     <title>Mi Portfolio | Harry Villanueva</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0f172a;
-            color: #f8fafc;
-        }
-
-        /* Colores extraídos del logo */
-        :root {
-            --primary: #6366f1; /* Indigo/Violeta */
-            --secondary: #06b6d4; /* Cian/Azul */
-            --accent: #a855f7; /* Púrpura */
-        }
-
-        .gradient-text {
-            background: linear-gradient(135deg, var(--secondary), var(--primary), var(--accent));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .glass-card {
-            background: rgba(30, 41, 59, 0.7);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .blob {
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            filter: blur(80px);
-            border-radius: 50%;
-            z-index: -1;
-            opacity: 0.2;
-            animation: move 20s infinite alternate;
-        }
-
-        @keyframes move {
-            from { transform: translate(0, 0); }
-            to { transform: translate(100px, 100px); }
-        }
-    </style>
 </head>
 <body class="overflow-x-hidden">
-
-    <!-- Blobs de fondo decorativos -->
     <div class="blob top-0 left-0"></div>
     <div class="blob bottom-0 right-0" style="animation-delay: -5s;"></div>
 
-    <!-- Navegación -->
     <nav class="fixed w-full z-50 glass-card border-none mt-4 mx-auto max-w-5xl left-0 right-0 rounded-2xl px-6 py-4 flex justify-between items-center transition-all duration-300" id="navbar">
         <div class="flex items-center gap-2">
-            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-indigo-600 flex items-center justify-center font-bold">
-                <!-- Miniatura de tu logo -->
-                v
-            </div>
+            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-indigo-600 flex items-center justify-center font-bold text-white">v</div>
             <span class="text-xl font-bold tracking-tight">Portfolio<span class="text-indigo-500"> Harry Villanueva</span></span>
         </div>
-        
-        <div class="hidden md:flex gap-8 font-medium">
+        <div class="hidden md:flex gap-8 font-medium text-slate-300">
             <a href="#inicio" class="hover:text-cyan-400 transition">Inicio</a>
             <a href="#sobre-mi" class="hover:text-cyan-400 transition">Sobre mí</a>
             <a href="#proyectos" class="hover:text-cyan-400 transition">Proyectos</a>
             <a href="#contacto" class="hover:text-cyan-400 transition">Contacto</a>
         </div>
-
-        <button class="md:hidden" id="menu-btn">
-            <i data-lucide="menu"></i>
-        </button>
+        <button class="md:hidden text-white" id="menu-btn"><i data-lucide="menu"></i></button>
     </nav>
 
-    <!-- Menú Móvil -->
-    <div id="mobile-menu" class="fixed inset-0 z-40 bg-slate-900 hidden flex-col items-center justify-center gap-8 text-2xl">
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-slate-900 hidden flex-col items-center justify-center gap-8 text-2xl text-white">
         <a href="#inicio" onclick="toggleMenu()">Inicio</a>
         <a href="#sobre-mi" onclick="toggleMenu()">Sobre mí</a>
         <a href="#proyectos" onclick="toggleMenu()">Proyectos</a>
@@ -90,140 +35,31 @@
     </div>
 
     <main class="max-w-6xl mx-auto px-6 pt-32">
-        
-        <!-- Hero Section -->
         <section id="inicio" class="min-h-[80vh] flex flex-col justify-center items-center text-center">
-            <div class="inline-block px-4 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-400 text-sm mb-6 animate-pulse">
-                Disponible para nuevos proyectos
-            </div>
-            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
-                Diseñando el futuro de la <br>
-                <span class="gradient-text">Web Moderna</span>
-            </h1>
-            <p class="text-slate-400 text-lg md:text-xl max-w-2xl mb-10">
-                Soy estudiante de Desarrollo Web especializado en crear experiencias digitales fluidas, 
-                utilizando tecnologías de vanguardia como Spring Boot, PHP y JavaScript.
-            </p>
+            <div class="inline-block px-4 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-400 text-sm mb-6 animate-pulse">Disponible para nuevos proyectos</div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Diseñando el futuro de la <br><span class="gradient-text">Web Moderna</span></h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-2xl mb-10">Soy estudiante de Desarrollo Web especializado en crear experiencias digitales fluidas con Spring Boot, PHP y WordPress.</p>
             <div class="flex gap-4">
-                <a href="#proyectos" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl font-semibold transition flex items-center gap-2">
-                    Ver trabajos <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-                <a href="#contacto" class="px-8 py-3 border border-slate-700 hover:bg-slate-800 rounded-xl font-semibold transition">
-                    Contactar
-                </a>
+                <a href="#proyectos" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-semibold transition flex items-center gap-2">Ver trabajos <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                <a href="#contacto" class="px-8 py-3 border border-slate-700 text-white hover:bg-slate-800 rounded-xl font-semibold transition">Contactar</a>
             </div>
         </section>
 
-        <!-- Sobre Mí / Tecnologías -->
-        <section id="sobre-mi" class="py-24">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <h2 class="text-3xl font-bold mb-6">Sobre mí</h2>
-                    <p class="text-slate-400 mb-6 leading-relaxed">
-                        Como estudiante apasionado por el desarrollo, me enfoco en el "clean code" y la eficiencia. Mi objetivo es transformar ideas complejas en interfaces intuitivas y potentes backends.
-                    </p>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="flex items-center gap-2 text-slate-300">
-                            <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> Java & Spring Boot
-                        </div>
-                        <div class="flex items-center gap-2 text-slate-300">
-                            <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> JavaScript (ES6+)
-                        </div>
-                        <div class="flex items-center gap-2 text-slate-300">
-                            <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> PHP & MySQL
-                        </div>
-                        <div class="flex items-center gap-2 text-slate-300">
-                            <i data-lucide="check-circle" class="text-cyan-400 w-5 h-5"></i> HTML5 & CSS3
-                        </div>
-                    </div>
-                </div>
-                <div class="glass-card p-8 rounded-3xl relative overflow-hidden">
-                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyan-500/20 blur-3xl rounded-full"></div>
-                    <div class="flex justify-between items-center mb-8">
-                        <span class="text-sm text-slate-400">Status del servidor</span>
-                        <span class="w-2 h-2 rounded-full bg-green-500 shadow-[0_0_10px_#22c55e]"></span>
-                    </div>
-                    <code class="text-indigo-400 block mb-2 font-mono text-sm">class Developer {</code>
-                    <code class="text-slate-300 block ml-4 mb-2 font-mono text-sm">constructor() {</code>
-                    <code class="text-slate-300 block ml-8 mb-2 font-mono text-sm">this.name = "Tu Nombre";</code>
-                    <code class="text-slate-300 block ml-8 mb-2 font-mono text-sm">this.passion = "Building Web Apps";</code>
-                    <code class="text-slate-300 block ml-4 mb-2 font-mono text-sm">}</code>
-                    <code class="text-indigo-400 block font-mono text-sm">}</code>
-                </div>
-            </div>
-        </section>
-
-        <!-- Proyectos -->
         <section id="proyectos" class="py-24">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
-                <div>
-                    <h2 class="text-3xl font-bold mb-2">Proyectos Destacados</h2>
-                    <p class="text-slate-400">Una selección de mis trabajos más recientes como estudiante.</p>
-                </div>
-                <div class="flex gap-2">
-                    <button class="p-2 border border-slate-700 rounded-lg hover:bg-slate-800"><i data-lucide="code-2"></i></button>
-                    <button class="p-2 border border-slate-700 rounded-lg hover:bg-slate-800"><i data-lucide="layout"></i></button>
-                </div>
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold mb-2 text-white">Proyectos Destacados</h2>
+                <p class="text-slate-400">Una selección de mis mejores trabajos.</p>
             </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Proyecto 1 -->
-                <div class="glass-card rounded-2xl overflow-hidden group hover:scale-[1.02] transition duration-300">
-                    <div class="h-48 bg-gradient-to-br from-slate-800 to-indigo-900 flex items-center justify-center p-4">
-                        <i data-lucide="database" class="w-16 h-16 text-indigo-400/50"></i>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">App de Gestión Inventario</h3>
-                        <p class="text-slate-400 text-sm mb-4">Desarrollado con Java Spring Boot y MySQL. Sistema CRUD completo con roles de usuario.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="text-xs px-2 py-1 bg-slate-700 rounded-md">Java</span>
-                            <span class="text-xs px-2 py-1 bg-slate-700 rounded-md">Spring</span>
-                        </div>
-                        <a href="#" class="text-cyan-400 hover:text-cyan-300 font-medium flex items-center gap-1">
-                            Explorar <i data-lucide="external-link" class="w-4 h-4"></i>
-                        </a>
-                    </div>
+            <div id="proyectos-container" class="grid md:grid-cols-3 gap-8 text-white">
                 </div>
-
-                <!-- Proyecto 2 -->
-                <div class="glass-card rounded-2xl overflow-hidden group hover:scale-[1.02] transition duration-300">
-                    <div class="h-48 bg-gradient-to-br from-slate-800 to-cyan-900 flex items-center justify-center p-4">
-                        <i data-lucide="shopping-cart" class="w-16 h-16 text-cyan-400/50"></i>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">E-commerce Mockup</h3>
-                        <p class="text-slate-400 text-sm mb-4">Interfaz interactiva en React y Tailwind con persistencia en localStorage.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="text-xs px-2 py-1 bg-slate-700 rounded-md">React</span>
-                            <span class="text-xs px-2 py-1 bg-slate-700 rounded-md">CSS</span>
-                        </div>
-                        <a href="#" class="text-cyan-400 hover:text-cyan-300 font-medium flex items-center gap-1">
-                            Explorar <i data-lucide="external-link" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Proyecto 3 -->
-                <div class="glass-card rounded-2xl overflow-hidden group hover:scale-[1.02] transition duration-300">
-                    <div class="h-48 bg-gradient-to-br from-slate-800 to-purple-900 flex items-center justify-center p-4">
-                        <i data-lucide="globe" class="w-16 h-16 text-purple-400/50"></i>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">Plataforma Educativa</h3>
-                        <p class="text-slate-400 text-sm mb-4">Back-end robusto desarrollado con PHP 8 y arquitectura MVC.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="text-xs px-2 py-1 bg-slate-700 rounded-md">PHP</span>
-                            <span class="text-xs px-2 py-1 bg-slate-700 rounded-md">SQL</span>
-                        </div>
-                        <a href="#" class="text-cyan-400 hover:text-cyan-300 font-medium flex items-center gap-1">
-                            Explorar <i data-lucide="external-link" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
+            <div class="mt-16 text-center">
+                <a href="proyectos.html" class="px-8 py-4 border border-indigo-500/30 bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-400 rounded-2xl font-bold transition-all inline-flex items-center gap-2 group">
+                    Ver todos los proyectos <i data-lucide="layout-grid" class="w-5 h-5 group-hover:rotate-12 transition-transform"></i>
+                </a>
             </div>
         </section>
 
-        <!-- Contacto -->
+         <!-- Contacto -->
         <section id="contacto" class="py-24 mb-24">
             <div class="glass-card rounded-[2rem] p-12 text-center max-w-4xl mx-auto border-indigo-500/20">
                 <h2 class="text-4xl font-bold mb-6">¿Hablamos de tu próximo proyecto?</h2>
@@ -233,13 +69,13 @@
                 <div class="flex flex-wrap justify-center gap-6">
                     <a href="mailto:tuemail@ejemplo.com" class="flex items-center gap-3 px-6 py-3 bg-white/5 hover:bg-white/10 rounded-2xl transition group border border-white/10">
                         <i data-lucide="mail" class="text-indigo-400 group-hover:scale-110 transition"></i>
-                        tuemail@ejemplo.com
+                        harryvillanueva@gmail.com
                     </a>
-                    <a href="https://linkedin.com" class="flex items-center gap-3 px-6 py-3 bg-white/5 hover:bg-white/10 rounded-2xl transition group border border-white/10">
+                    <a href="https://www.linkedin.com/in/harry-hans-villanueva-gallardo-448739116/" target="_blank" class="flex items-center gap-3 px-6 py-3 bg-white/5 hover:bg-white/10 rounded-2xl transition group border border-white/10">
                         <i data-lucide="linkedin" class="text-cyan-400 group-hover:scale-110 transition"></i>
                         LinkedIn
                     </a>
-                    <a href="https://github.com" class="flex items-center gap-3 px-6 py-3 bg-white/5 hover:bg-white/10 rounded-2xl transition group border border-white/10">
+                    <a href="https://github.com/harryvillanueva" target="_blank" class="flex items-center gap-3 px-6 py-3 bg-white/5 hover:bg-white/10 rounded-2xl transition group border border-white/10">
                         <i data-lucide="github" class="text-white group-hover:scale-110 transition"></i>
                         GitHub
                     </a>
@@ -253,33 +89,6 @@
         <p>&copy; 2026 DevPortfolio  VillanuevaStudioWeb. Diseñado por Harry Villanueva.</p>
     </footer>
 
-    <script>
-        // Inicializar iconos de Lucide
-        lucide.createIcons();
-
-        // Lógica del Menú Móvil
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        function toggleMenu() {
-            mobileMenu.classList.toggle('hidden');
-            mobileMenu.classList.toggle('flex');
-            document.body.classList.toggle('overflow-hidden');
-        }
-
-        menuBtn.addEventListener('click', toggleMenu);
-
-        // Efecto Scroll en Navbar
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                nav.classList.add('py-2', 'mt-0', 'max-w-full', 'rounded-none');
-                nav.classList.remove('mt-4', 'max-w-5xl', 'rounded-2xl');
-            } else {
-                nav.classList.remove('py-2', 'mt-0', 'max-w-full', 'rounded-none');
-                nav.classList.add('mt-4', 'max-w-5xl', 'rounded-2xl');
-            }
-        });
-    </script>
+    <script src="index.js"></script>
 </body>
 </html>
